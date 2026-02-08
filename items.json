@@ -1,0 +1,13 @@
+{
+  "prices": {
+    "Magic Fruit": 30000,
+    "Stat Crystal": 7500,
+    "Perfect Stat Cube": 30000,
+    "Basic Scroll": 600,
+    "Epic Scroll": 1500,
+    "Legendary Scroll": 7500,
+    "Powercell Tier 1": 1500,
+    "Powercell Tier 2": 75,
+    "Powercell Tier 3": 300
+  }
+}
